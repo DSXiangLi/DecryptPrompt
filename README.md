@@ -110,6 +110,7 @@
 - Hybrid Reasoning Agent
 - JevAgentHarness
 - The Agentic Scientist: Orchestrating Coding
+- Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy
 
 ### Skill Evolution
 - WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution
@@ -1221,6 +1222,7 @@
   - Improving Factuality and Reasoning in Language Models through Multiagent Debate
   - Selective-LAMA: Selective Prediction for Confidence-Aware Evaluation of Language Models
   - Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs
+  - DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness
 - Reviewing and Calibration
   - Truth-o-meter: Collaborating with llm in fighting its hallucinations
   - RARR: Researching and Revising What Language Models Say, Using Language Models
@@ -1259,6 +1261,7 @@
   - ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering
   - FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning
   - Supporting Our AI Overlords: Redesigning Data Systems to be Agent-First
+  - PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting
 
 ### 推理优化(inference)
 - Fast Transformer Decoding: One Write-Head is All You Need
@@ -1386,6 +1389,7 @@
   - Emerging Ability of Large Language Models :star:
   - LANGUAGE MODELS REPRESENT SPACE AND TIME
   - Are Emergent Abilities of Large Language Models a Mirage?
+  - Phase Transitions in Large Language Models and the O(N) Model
 - 能力评估
   - IS CHATGPT A GENERAL-PURPOSE NATURAL LANGUAGE PROCESSING TASK SOLVER?
   - Can Large Language Models Infer Causation from Correlation?
@@ -1461,6 +1465,7 @@
 - Curiosity-driven Red-teaming for Large Language Models
 - Red Teaming Language Models with Language Models
 - EXPLORE, ESTABLISH, EXPLOIT: RED-TEAMING LANGUAGE MODELS FROM SCRATCH
+- Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models
 
 
 ### 对话模型
