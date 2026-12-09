@@ -680,6 +680,7 @@
     - Can LLM-based Financial Investing Strategies Outperform the Market in Long Run?
     - Advancing Financial Engineering with Foundation Models: Progress, Applications, and Challenges
     - AlphaAgents: Large Language Model based Multi-Agents for Equity Portfolio Constructions
+    - AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search
   - 生物医疗
     - GeneGPT: Augmenting Large Language Models with Domain Tools for Improved Access to Biomedical Information
     - ChemCrow Augmenting large language models with chemistry tools
@@ -1055,6 +1056,7 @@
   - Towards Trustworthy Large Language Models in Industry Domains
   - When AI Meets Finance (StockAgent): Large Language Model-based Stock Trading in Simulated Real-world Environments
   - A Survey of Large Language Models for Financial Applications: Progress, Prospects and Challenges
+  - LLMs Meet Finance: Fine-Tuning Foundation Models for the Open FinLLM Leaderboard
 - 生物医疗
   - MedGPT: Medical Concept Prediction from Clinical Narratives
   - BioGPT：Generative Pre-trained Transformer for Biomedical Text Generation and Mining
