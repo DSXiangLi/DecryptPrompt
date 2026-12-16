@@ -111,6 +111,7 @@
 - JevAgentHarness
 - The Agentic Scientist: Orchestrating Coding
 - Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy
+- AutoSR: Automatic Symbolic Regression by Searching Research States
 
 ### Skill Evolution
 - WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution
@@ -1264,6 +1265,7 @@
   - FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning
   - Supporting Our AI Overlords: Redesigning Data Systems to be Agent-First
   - PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting
+  - SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents
 
 ### 推理优化(inference)
 - Fast Transformer Decoding: One Write-Head is All You Need
@@ -1374,6 +1376,7 @@
 - Large Models for Time Series and Spatio-Temporal Data: A Survey and Outlook
 - A Survey on Language Models for Code
 - Model-as-a-Service (MaaS): A Survey
+- What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification
 
 ### 大模型能力探究
 - In Context Learning 
@@ -1406,6 +1409,7 @@
   - On the Robustness of ChatGPT: An Adversarial and Out-of-distribution Perspective 
   - Language acquisition: do children and language models follow similar learning stages?
   - Language is primarily a tool for communication rather than thought
+  - Cross-Task Dissociation in Frontier Vision-Language Model Theory of Mind
 - 领域能力
   - Capabilities of GPT-4 on Medical Challenge Problems
   - Can Generalist Foundation Models Outcompete Special-Purpose Tuning? Case Study in Medicine
