@@ -111,6 +111,7 @@
 - JevAgentHarness
 - The Agentic Scientist: Orchestrating Coding
 - Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy
+- Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime
 
 ### Skill Evolution
 - WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution
