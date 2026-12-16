@@ -93,7 +93,7 @@
 - [和AI一起搞事情#6. 如何实现Lovart元素编辑？](https://cloud.tencent.com/developer/article/2673064)
 - [和AI一起搞事情#7. 给游戏NPC接入Hermes？](https://cloud.tencent.com/developer/article/2685619)
 - [和AI一起搞事情#8. 分析1000+对话得到：技能炼金术](https://cloud.tencent.com/developer/article/2738789)
-
+- [和AI一起搞事情#9. Jev不就是个 JSON 分类器？我劝你把这篇看完再说](https://cloud.tencent.com/developer/article/2760646)
 
 ## 论文汇总
 
@@ -106,6 +106,11 @@
 - AutoSaddler: Automatic Harness Optimization
 - Meta Harness
 - Loop Engineering: The Anthropic Playbook
+- Agora: Git as Shared Memory for Collective AutoResearch
+- Hybrid Reasoning Agent
+- JevAgentHarness
+- The Agentic Scientist: Orchestrating Coding
+- Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy
 
 ### Skill Evolution
 - WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolution
@@ -197,6 +202,7 @@
   - Thinking with Programming Vision: Towards a Unified View for Thinking with Images
   - Scaling Agent Learning via Experience Synthesis
   - CaveAgent: Transforming LLMs into Stateful Runtime Operators
+  - Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction
 - 经验学习
   - Welcome to the Era of Experience
   - Agent Learning via Early Experience
@@ -674,6 +680,7 @@
     - Can LLM-based Financial Investing Strategies Outperform the Market in Long Run?
     - Advancing Financial Engineering with Foundation Models: Progress, Applications, and Challenges
     - AlphaAgents: Large Language Model based Multi-Agents for Equity Portfolio Constructions
+    - AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search
   - 生物医疗
     - GeneGPT: Augmenting Large Language Models with Domain Tools for Improved Access to Biomedical Information
     - ChemCrow Augmenting large language models with chemistry tools
@@ -825,6 +832,8 @@
   - CHAIN-OF-NOTE: ENHANCING ROBUSTNESS IN RETRIEVAL-AUGMENTED LANGUAGE MODELS
   - RAFT: Adapting Language Model to Domain Specific RAG
   - Rich Knowledge Sources Bring Complex Knowledge Conflicts: Recalibrating Models to Reflect Conflicting Evidence
+  - ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation
+  - SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation
 - 其他论文
   - Investigating the Factual Knowledge Boundary of Large Language Models with Retrieval Augmentation
   - PDFTriage: Question Answering over Long, Structured Documents
@@ -857,6 +866,7 @@
   - [Anthropic Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval)
   - Multi-Level Querying using A Knowledge Pyramid
   - A Survey of Query Optimization in Large Language Models
+  - ExpandR: Teaching Dense Retrievers Beyond Queries with LLM Guidance
 - Ranking
   - A Setwise Approach for Effective and Highly Efficient Zero-shot Ranking with Large Language Models
   - RankVicuna: Zero-Shot Listwise Document Reranking with Open-Source Large Language Models
@@ -1046,6 +1056,7 @@
   - Towards Trustworthy Large Language Models in Industry Domains
   - When AI Meets Finance (StockAgent): Large Language Model-based Stock Trading in Simulated Real-world Environments
   - A Survey of Large Language Models for Financial Applications: Progress, Prospects and Challenges
+  - LLMs Meet Finance: Fine-Tuning Foundation Models for the Open FinLLM Leaderboard
 - 生物医疗
   - MedGPT: Medical Concept Prediction from Clinical Narratives
   - BioGPT：Generative Pre-trained Transformer for Biomedical Text Generation and Mining
@@ -1118,6 +1129,7 @@
   - Untie the Knots: An Efficient Data Augmentation Strategy for Long-Context Pre-Training in Language Models
   - LIFT: Improving Long Context Understanding of Large Language Models through Long Input Fine-Tuning
   - REFRAG: Rethinking RAG based Decoding
+  - Chunks as Arms: Multi-Armed Bandit-Guided Sampling for Long-Context LLM Preference Optimization
 - 效率优化
   - Efficient Attention: Attention with Linear Complexities
   - Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention
@@ -1212,6 +1224,7 @@
   - Improving Factuality and Reasoning in Language Models through Multiagent Debate
   - Selective-LAMA: Selective Prediction for Confidence-Aware Evaluation of Language Models
   - Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs
+  - DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness
 - Reviewing and Calibration
   - Truth-o-meter: Collaborating with llm in fighting its hallucinations
   - RARR: Researching and Revising What Language Models Say, Using Language Models
@@ -1250,6 +1263,7 @@
   - ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering
   - FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning
   - Supporting Our AI Overlords: Redesigning Data Systems to be Agent-First
+  - PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting
 
 ### 推理优化(inference)
 - Fast Transformer Decoding: One Write-Head is All You Need
@@ -1262,6 +1276,7 @@
 - XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models
 - Precise Length Control in Large Language Models
 - Top-nσ: Not All Logits Are You Need
+- Empirical Analysis of Decoding Biases in Masked Diffusion Models
 -  context cache
   - Prompt Cache: Modular Attention Reuse for Low-Latency Inference 
   - SGLang: Efficient Execution of Structured Language Model Programs
@@ -1376,6 +1391,7 @@
   - Emerging Ability of Large Language Models :star:
   - LANGUAGE MODELS REPRESENT SPACE AND TIME
   - Are Emergent Abilities of Large Language Models a Mirage?
+  - Phase Transitions in Large Language Models and the O(N) Model
 - 能力评估
   - IS CHATGPT A GENERAL-PURPOSE NATURAL LANGUAGE PROCESSING TASK SOLVER?
   - Can Large Language Models Infer Causation from Correlation?
@@ -1451,6 +1467,7 @@
 - Curiosity-driven Red-teaming for Large Language Models
 - Red Teaming Language Models with Language Models
 - EXPLORE, ESTABLISH, EXPLOIT: RED-TEAMING LANGUAGE MODELS FROM SCRATCH
+- Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models
 
 
 ### 对话模型
