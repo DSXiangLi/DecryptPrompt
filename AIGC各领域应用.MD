@@ -249,6 +249,7 @@
 - [Elai](https://app.elai.io/): 支持大纲直接生成数字人播报视频，免费试用只能制作几分钟
 - [pitchboom.io](https://pitchboom.io): 粘贴产品网址或两行简介，生成动态图形（motion design）视频广告：自动写脚本，生成可编辑、确认后才渲染的分镜，配音（34种语言）和配乐，输出1080p MP4，16:9、9:16、1:1、4:5、3:4 各画幅重新排版而非裁剪；注册即送500积分（无需绑卡），付费订阅每月30欧元起
 - [Imagera](https://imagera.ai)：网页端 AI 图片、视频、配音和音乐创作工作室，Character ID 让同一角色或产品在多个镜头中保持一致，AI Smart Director 一句提示词生成带分镜、剪辑、配乐和旁白的多镜头短片；付费订阅（积分制）
+- [SpokesX](https://www.spokesx.com): 面向营销与增长团队的网页端 AI 数字人口播与提示词短视频工作台，支持多品牌空间资产隔离、可复用 AIGC 演员、生成前积分报价与免绑社媒账号导出 1080p MP4；付费订阅（积分制，$49/月起，年付折合 $35/月），另提供 8 款免登录浏览器本地规划工具（[SpokesX Free Tools](https://www.spokesx.com/tools)）
 
 ### 音频生成
 - [GenFM](https://elevenlabs.io/blog/genfm-on-elevenreader)：商业化多语言AI播客
