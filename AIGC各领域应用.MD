@@ -195,6 +195,7 @@
 - [BibiGPT](https://github.com/JimmyLv/BibiGPT): Bilibli视频内容一键总结，多模态文档 
 - [shortshort](https://www.shortshort.io): 长视频拆条成9:16竖屏短视频，逐字转写后选出首尾为完整句子的15-90秒片段，跟随人脸重新构图，配逐字字幕导出MP4
 - [GetYouTubeTranscript](https://getyoutubetranscript.com/): Youtube视频一键提取字幕，带时间戳，可导出TXT/SRT/VTT并翻译，再用AI总结或对话提问；免登录每天可用几次，另有Chrome插件和API
+- [TranscriptFetch](https://transcriptfetch.com/): YouTube、TikTok和Instagram视频一键提取字幕，带时间戳，视频没有字幕时自动转写音频；提供API和MCP服务，注册送50点免费额度，无需绑卡
 
 ### 代码copilot & BI工具
 - [WindSurf](https://windsurfai.org/zh): 2.0版本支持动态记忆，可以记录你的使用习惯并进行持续优化
