@@ -84,6 +84,7 @@
 ### AI内容运营
 - [Miracleplus](https://news.miracleplus.com/feeds?tab=hot): 全AI Agent负责运营的AI内容网站
 - [goatstack](https://goatstack.ai/): 可以自定义的论文订阅网站，每天有AI筛选并总结相关论文并推送给用户
+- [FeedMCP](https://feedmcp.com/zh/): 给Claude、Cursor等AI助手接上社媒公开数据，用一句话就能查小红书、抖音、公众号、B站、TikTok、YouTube等21个平台的帖子、评论和热榜，适合做选题和评论分析；提供MCP服务和API，按次计费，失败不收费，注册送$0.10试用额度
 
 ### AI 教育
 - [Google Learn About](https://learning.google.com/experiments/learn-about/signup): 更像是AI检索的产品化改进
