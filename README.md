@@ -1487,4 +1487,4 @@
 - The economic potential of generative AI
 - A PhD Student’s Perspective on Research in NLP in the Era of Very Large Language Models
 - How People Use ChatGPT
-- [BenchGecko](https://benchgecko.ai/zh/) - 全面的AI模型基准评测平台，覆盖128个评估基准，支持跨供应商价格对比和AI经济追踪。
+- [BenchGecko](https://benchgecko.ai/zh/) - AI模型在各家供应商的价格、注明来源的基准分数和 BenchGecko 自己的模型测试。
