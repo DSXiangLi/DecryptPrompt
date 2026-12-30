@@ -146,6 +146,7 @@
   - Goedel-Prover: A Frontier Model for Open-Source Automated Theorem Proving
   - PROVABLE SCALING LAWS OF FEATURE EMERGENCE FROM LEARNING DYNAMICS OF GROKKING
   - Do Machine Learning Models Memorize or Generalize?
+  - Tail-Likelihood Reinforcement Learning
 - slow thinking COT
   - O1 Replication Journey: A Strategic Progress Report – Part 1  :star:
   - Marco-o1: Towards Open Reasoning Models for Open-Ended Solutions
